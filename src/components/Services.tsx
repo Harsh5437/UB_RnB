@@ -6,12 +6,12 @@ const Services = () => {
     {
       icon: Ruler,
       title: "Highway Planning & Design",
-      description: "Comprehensive planning and engineering design for highways and expressways with focus on safety and efficiency."
+      description: "Comprehensive planning and engineering design for highways with focus on safety and efficiency."
     },
     {
       icon: Construction,
       title: "Bridge Engineering",
-      description: "Design and construction of cable-stayed bridges, box girders, and culverts using advanced structural analysis."
+      description: "Design and Drawing of cable-stayed bridges, box girders, and culverts using advanced structural analysis."
     },
     {
       icon: Hammer,
@@ -41,10 +41,10 @@ const Services = () => {
               Our Services
             </div>
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
-              End-to-End Infrastructure Solutions
+              End-to-End Infrastructure Design Solutions
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Comprehensive services covering every aspect of road and bridge infrastructure development
+              Comprehensive services covering every aspect of road and bridge Design
             </p>
           </div>
         </AnimatedSection>

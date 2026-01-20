@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
+import logo from "@/assets/urbanbuild-logo.png";
 import { Button } from "@/components/ui/button";
 
 const Header = () => {
@@ -18,8 +19,12 @@ const Header = () => {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           <div className="flex items-center space-x-2">
-            <div className="w-8 h-8 bg-primary rounded-md flex items-center justify-center">
-              <span className="text-primary-foreground font-bold text-lg">U</span>
+             <div className="flex items-center gap-4 group">
+            <img 
+              src={logo} 
+              alt="UrbanBuild Logo" 
+              className="h-10 md:h-12 w-auto transition-transform duration-500 group-hover:scale-110 group-hover:rotate-3 mix-blend-normal"
+            />
             </div>
             <div>
               <h1 className="text-xl font-bold text-foreground">UrbanBuild™</h1>

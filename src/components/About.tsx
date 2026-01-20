@@ -4,9 +4,9 @@ import AnimatedSection from "./AnimatedSection";
 const About = () => {
   const capabilities = [
     "Highway & Expressway Design",
-    "Bridge & Culvert Engineering",
-    "Road Rehabilitation & Maintenance",
-    "Smart Infrastructure Integration"
+    "Bridge & Culvert Design",
+    "Road Planning & Feasibility",
+    "Smart Infrastructure Design"
   ];
 
   return (
@@ -25,7 +25,7 @@ const About = () => {
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
               UrbanBuild™ Roads & Bridges Division is at the forefront of infrastructure development, 
-              specializing in the design, construction, and maintenance of highways, expressways, and bridges 
+              specializing in the design, consultancy, highways and bridges 
               that form the backbone of India's connectivity network. With decades of combined expertise and 
               cutting-edge technology, we deliver projects that stand the test of time.
             </p>

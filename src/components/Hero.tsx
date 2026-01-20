@@ -35,7 +35,7 @@ const Hero = () => {
           <div className="inline-flex items-center gap-2 bg-primary/10 backdrop-blur-sm border border-primary/20 rounded-full px-4 py-2 mb-6 animate-fade-in">
             <Sparkles className="w-4 h-4 text-primary animate-glow" />
             <span className="text-black font-medium text-foreground">
-              Engineering Excellence Since 2024
+              Engineering Progress With Precision..
             </span>
           </div>
 

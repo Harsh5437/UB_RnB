@@ -7,12 +7,12 @@ import gallery6 from "@/assets/gallery-6.jpg";
 
 const Gallery = () => {
   const images = [
-    { src: gallery1, alt: "Highway construction with modern machinery" },
-    { src: gallery2, alt: "Bridge foundation and pier construction" },
+    { src: gallery1, alt: "Lal-Danth Traffic Design" },
+    { src: gallery2, alt: "GAD Design" },
     { src: gallery3, alt: "Road quality testing and instrumentation" },
     { src: gallery4, alt: "Expressway interchange aerial view" },
     { src: gallery5, alt: "Illuminated bridge at night" },
-    { src: gallery6, alt: "Construction team planning on site" }
+    { src: gallery6, alt: "Crossection Design Of 4-Lane" }
   ];
 
   return (

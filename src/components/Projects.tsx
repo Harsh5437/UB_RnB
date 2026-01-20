@@ -7,10 +7,10 @@ import { MapPin } from "lucide-react";
 const Projects = () => {
   const projects = [
     {
-      title: "Dehradun–Rishikesh Expressway",
-      description: "A landmark 36 km expressway project reducing travel time and enhancing connectivity to the Himalayan region with advanced engineering solutions.",
+      title: "Roorkee 4-Lane Highway Design",
+      description: "The proposed 4-lane configuration is designed to accommodate current and future traffic demands, reduce congestion, enhance travel speed, and ensure safer movement for all road users. Special attention has been given to proper drainage, access control, and intersection design to improve overall pavement performance and service life.",
       image: expresswayImg,
-      location: "Uttarakhand"
+      location: "Roorkee,Uttarakhand"
     },
     {
       title: "Yamuna River Cable-Stayed Bridge",

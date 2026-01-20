@@ -1,3 +1,5 @@
+import logo from "@/assets/urbanbuild-logo.png";
+
 const Footer = () => {
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
@@ -6,22 +8,29 @@ const Footer = () => {
     }
   };
 
+  
+
   return (
     <footer className="bg-card border-t border-border py-12">
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-3 gap-8 mb-8">
           <div>
             <div className="flex items-center space-x-2 mb-4">
-              <div className="w-8 h-8 bg-primary rounded-md flex items-center justify-center">
-                <span className="text-primary-foreground font-bold text-lg">U</span>
-              </div>
+              <div className="flex items-center gap-4 group">
+            <img 
+              src={logo} 
+              alt="UrbanBuild Logo" 
+              className="h-10 md:h-12 w-auto transition-transform duration-500 group-hover:scale-110 group-hover:rotate-3 mix-blend-normal"
+            />
+            
+          </div>
               <div>
                 <h3 className="text-lg font-bold text-card-foreground">UrbanBuild™</h3>
                 <p className="text-xs text-muted-foreground">Roads & Bridges Division</p>
               </div>
             </div>
             <p className="text-sm text-muted-foreground">
-              Engineering pathways for sustainable infrastructure.
+              Engineering Progress With Precision.
             </p>
           </div>
 
@@ -38,9 +47,9 @@ const Footer = () => {
           <div>
             <h4 className="font-semibold text-card-foreground mb-4">Contact</h4>
             <div className="space-y-2 text-sm text-muted-foreground">
-              <p>Dehradun, Uttarakhand, India</p>
+              <p>JollyGrant, Dehradun, Uttarakhand, India</p>
               <p>rnb@urbanbuild.in</p>
-              <p>+91 XXXXX XXXXX</p>
+              <p>+91 8291722917 </p>
             </div>
           </div>
         </div>
